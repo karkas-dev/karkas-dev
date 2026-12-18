@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Karkas">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#181B21"/>
+      <stop offset="1" stop-color="#0B0C0E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="86%" r="75%">
+      <stop offset="0" stop-color="#FF7A2F" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#FF7A2F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="54" fill="url(#bg)"/>
+  <rect width="240" height="240" rx="54" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="237" height="237" rx="52.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09" stroke-width="3"/>
+  <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <text x="120" y="138" font-size="108" font-weight="700" fill="#EDEAE4">K</text>
+    <rect x="96" y="154" width="48" height="4" rx="2" fill="#FF7A2F"/>
+    <text x="124" y="192" font-size="16" font-weight="600" letter-spacing="6" fill="#A6A199">KARKAS</text>
+  </g>
+</svg>

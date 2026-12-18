@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Karkas — сайты, веб-приложения, Telegram-боты, AI и автоматизация</title>
+  <desc id="desc">Тёмный баннер Karkas с монограммой K и описанием услуг</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15181E"/>
+      <stop offset=".55" stop-color="#0D0F12"/>
+      <stop offset="1" stop-color="#090A0C"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1D24"/>
+      <stop offset="1" stop-color="#0E1014"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#FF7A2F" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="#FF7A2F" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#FF7A2F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="8%" cy="105%" r="55%">
+      <stop offset="0" stop-color="#FFB07F" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#FFB07F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A2F"/>
+      <stop offset="1" stop-color="#FFB07F"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#glow1)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1278" height="358" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="2"/>
+
+  <!-- Правая часть: монограмма в карточке -->
+  <g>
+    <circle cx="1040" cy="180" r="158" fill="none" stroke="#FF7A2F" stroke-opacity=".12" stroke-width="2"/>
+    <circle cx="1040" cy="180" r="118" fill="none" stroke="#FF7A2F" stroke-opacity=".18" stroke-width="2"/>
+    <rect x="916" y="57" width="232" height="244" rx="54" fill="none" stroke="#FF7A2F" stroke-opacity=".32" stroke-width="3" transform="rotate(9 1032 179)"/>
+    <rect x="922" y="60" width="236" height="240" rx="52" fill="url(#card)" stroke="#2B3039" stroke-width="2"/>
+    <rect x="922" y="60" width="236" height="240" rx="52" fill="none" stroke="#FFFFFF" stroke-opacity=".05" stroke-width="2"/>
+    <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+      <text x="1040" y="192" font-size="122" font-weight="700" fill="#EDEAE4">K</text>
+      <rect x="1008" y="210" width="64" height="4" rx="2" fill="url(#accent)"/>
+      <text x="1043" y="252" font-size="19" font-weight="600" letter-spacing="8" fill="#A6A199">KARKAS</text>
+    </g>
+    <circle cx="1212" cy="92" r="6" fill="#FF7A2F"/>
+    <circle cx="862" cy="274" r="4" fill="#EDEAE4" fill-opacity=".6"/>
+    <path d="M858 86h18M867 77v18" stroke="#EDEAE4" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1186 282h14M1193 275v14" stroke="#FF7A2F" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Левая часть: статус, логотип, название, описание -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <rect x="64" y="48" width="270" height="38" rx="19" fill="#14171C" stroke="#2A2E36" stroke-width="1.5"/>
+    <circle cx="87" cy="67" r="5" fill="#FF7A2F"/>
+    <text x="102" y="72.5" font-size="16" font-weight="600" fill="#EDEAE4">Открыт к новым проектам</text>
+
+    <rect x="64" y="124" width="80" height="80" rx="20" fill="#111318" stroke="#252A32" stroke-width="2"/>
+    <g text-anchor="middle">
+      <text x="104" y="176" font-size="46" font-weight="700" fill="#EDEAE4">K</text>
+      <rect x="92" y="185" width="24" height="3" rx="1.5" fill="#FF7A2F"/>
+    </g>
+
+    <text x="166" y="188" font-size="78" font-weight="700" letter-spacing="-2.5" fill="#EDEAE4">Karkas</text>
+    <text x="168" y="228" font-size="20" fill="#A6A199">Сайты · Веб-приложения · Telegram-боты · AI · Автоматизация</text>
+
+    <rect x="168" y="256" width="52" height="3" fill="#FF7A2F"/>
+    <text x="168" y="290" font-size="18" fill="#8B8780">Дизайн, код, запуск и поддержка — в одних руках</text>
+  </g>
+</svg>
