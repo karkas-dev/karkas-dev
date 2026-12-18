@@ -5,9 +5,9 @@
 </div>
 
 <div align="center">
-  <a href="https://karkas-dev.github.io"><img src="https://img.shields.io/badge/Website-karkas-dev.github.io-FF7A2F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Сайт"></a>
+  <a href="https://karkas-dev.github.io"><img src="https://img.shields.io/badge/Website-karkas--dev.github.io-FF7A2F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Сайт"></a>
   <a href="https://t.me/ne_dosyp"><img src="https://img.shields.io/badge/Telegram-ne__dosyp-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://github.com/karkas-dev"><img src="https://img.shields.io/badge/GitHub-karkas-dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/karkas-dev"><img src="https://img.shields.io/badge/GitHub-karkas--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
 ## Привет! Это Karkas 👋
@@ -145,5 +145,5 @@ CLI-утилиты, десктоп-приложения, скрипты и пр�
   <p>Опишите идею в паре предложений — отвечу в Telegram в течение дня и предложу решение.</p>
   <a href="https://t.me/ne_dosyp"><img src="https://img.shields.io/badge/Telegram-@ne__dosyp-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Написать в Telegram"></a>
   &nbsp;
-  <a href="https://karkas-dev.github.io"><img src="https://img.shields.io/badge/Website-karkas-dev.github.io-FF7A2F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Открыть сайт"></a>
+  <a href="https://karkas-dev.github.io"><img src="https://img.shields.io/badge/Website-karkas--dev.github.io-FF7A2F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Открыть сайт"></a>
 </div>
