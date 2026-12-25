@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="180" viewBox="0 0 1230 180" role="img" aria-label="Как я работаю">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15181E"/>
+      <stop offset=".58" stop-color="#0D0F12"/>
+      <stop offset="1" stop-color="#090A0C"/>
+    </linearGradient>
+    <radialGradient id="ember" cx="92%" cy="18%" r="65%">
+      <stop offset="0" stop-color="#FF7A2F" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#FF7A2F" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#FF7A2F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emberLeft" cx="12%" cy="95%" r="55%">
+      <stop offset="0" stop-color="#FFB07F" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#FFB07F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A2F"/>
+      <stop offset="1" stop-color="#FFB07F"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".038" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1230" height="180" rx="14" fill="url(#bg)"/>
+  <rect width="1230" height="180" rx="14" fill="url(#grid)"/>
+  <rect width="1230" height="180" rx="14" fill="url(#ember)"/>
+  <rect x="0.75" y="0.75" width="1228.5" height="178.5" rx="13.25" fill="none" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="1.5"/>
+  
+        <rect x="26" y="28" width="266" height="124" rx="10" fill="#111318" stroke="#22252B" stroke-width="1.2"/>
+        <text x="48" y="60" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FF7A2F">STEP 01</text>
+        <text x="48" y="90" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EDEAE4">БРИФ</text>
+        <text x="48" y="116" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A6A199">15–30 мин в Telegram</text>
+        <text x="48" y="136" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6F6B65">Цели, сроки и формат</text>
+        <path d="M300 90 H318 M313 84 L319 90 L313 96" stroke="#FF7A2F" stroke-opacity=".8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="330" y="28" width="266" height="124" rx="10" fill="#111318" stroke="#22252B" stroke-width="1.2"/>
+        <text x="352" y="60" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FF7A2F">STEP 02</text>
+        <text x="352" y="90" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EDEAE4">ПЛАН И СМЕТА</text>
+        <text x="352" y="116" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A6A199">Фиксирую до старта</text>
+        <text x="352" y="136" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6F6B65">Без скрытых доплат</text>
+        <path d="M604 90 H622 M617 84 L623 90 L617 96" stroke="#FF7A2F" stroke-opacity=".8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="634" y="28" width="266" height="124" rx="10" fill="#111318" stroke="#22252B" stroke-width="1.2"/>
+        <text x="656" y="60" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FF7A2F">STEP 03</text>
+        <text x="656" y="90" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EDEAE4">РАЗРАБОТКА</text>
+        <text x="656" y="116" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A6A199">Короткие итерации</text>
+        <text x="656" y="136" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6F6B65">Показываю прогресс</text>
+        <path d="M908 90 H926 M921 84 L927 90 L921 96" stroke="#FF7A2F" stroke-opacity=".8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="938" y="28" width="266" height="124" rx="10" fill="#111318" stroke="#22252B" stroke-width="1.2"/>
+        <text x="960" y="60" font-family="'Cascadia Mono', 'JetBrains Mono', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#FF7A2F">STEP 04</text>
+        <text x="960" y="90" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#EDEAE4">ЗАПУСК</text>
+        <text x="960" y="116" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A6A199">Деплой и передача</text>
+        <text x="960" y="136" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6F6B65">30 дней гарантии</text>
+        
+</svg>
