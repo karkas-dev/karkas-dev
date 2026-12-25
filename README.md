@@ -18,12 +18,26 @@
 
 ---
 
+## 🚀 Витрина проектов и шаблонов
+
+Готовые примеры и стартовые архитектуры под каждое направление — можно посмотреть код или открыть живое демо:
+
+| Проект | Направление | Стек | Демо / Код |
+| :--- | :--- | :--- | :--- |
+| [**karkas-dev.github.io**](https://github.com/karkas-dev/karkas-dev.github.io) | 🌐 Сайт-портфолио Karkas | HTML · CSS · JS | [Открыть сайт](https://karkas-dev.github.io) |
+| [**karkas-landing-kit**](https://github.com/karkas-dev/karkas-landing-kit) | 🌐 Шаблон лендинга с заявками | HTML · CSS · JS | [Живое демо](https://karkas-dev.github.io/karkas-landing-kit/) |
+| [**karkas-crm-mini**](https://github.com/karkas-dev/karkas-crm-mini) | ⚙️ Мини-CRM (Kanban, поиск, CSV) | HTML · JS · LocalStorage | [Живое демо](https://karkas-dev.github.io/karkas-crm-mini/) |
+| [**karkas-tg-bot-template**](https://github.com/karkas-dev/karkas-tg-bot-template) | 🤖 Telegram-бот с воронкой заявок | Python · aiogram 3 · FSM | [Смотреть код](https://github.com/karkas-dev/karkas-tg-bot-template) |
+| [**karkas-ai-rag-assistant**](https://github.com/karkas-dev/karkas-ai-rag-assistant) | 🧠 AI-ассистент по базе знаний (RAG) | Python · FastAPI · LLM | [Смотреть код](https://github.com/karkas-dev/karkas-ai-rag-assistant) |
+| [**karkas-fastapi-starter**](https://github.com/karkas-dev/karkas-fastapi-starter) | 🛠 Чистый REST API шаблон | Python · FastAPI · Docker | [Смотреть код](https://github.com/karkas-dev/karkas-fastapi-starter) |
+| [**karkas-cli-toolbox**](https://github.com/karkas-dev/karkas-cli-toolbox) | 🧩 CLI-утилиты автоматизации | Python · stdlib | [Смотреть код](https://github.com/karkas-dev/karkas-cli-toolbox) |
+
+---
+
 ## Чем могу помочь
 
 ### 🌐 Сайты и лендинги
-
 Продающие страницы, сайты-визитки, портфолио и промо-сайты, которые приводят заявки и вызывают доверие.
-
 - структура и тексты под задачу бизнеса;
 - индивидуальный дизайн, анимации и адаптив под все экраны;
 - SEO-база, аналитика, формы заявок в Telegram;
@@ -32,9 +46,7 @@
 *Ориентир: от 30 000 ₽ · от 5 дней*
 
 ### ⚙️ Веб-приложения и CRM
-
 Личные кабинеты, админ-панели, CRM, дашборды и внутренние сервисы — чтобы заявки не терялись в таблицах и мессенджерах.
-
 - сценарии, роли пользователей и понятная админка;
 - заявки, заказы, статусы, фильтры и дашборды;
 - интеграции с платежами, почтой, таблицами и внешними API;
@@ -43,9 +55,7 @@
 *Ориентир: от 60 000 ₽ · от 2 недель*
 
 ### 🤖 Telegram-боты и автоматизация
-
 Боты для продаж, поддержки, заявок и уведомлений. Автоматизирую рутину, которая съедает время команды.
-
 - магазины с каталогом, корзиной, оплатой и доставкой;
 - боты-квизы, воронки, рассылки и поддержка клиентов;
 - парсеры, сбор данных, мониторинг цен и отчёты;
@@ -54,9 +64,7 @@
 *Ориентир: от 20 000 ₽ · от 3 дней*
 
 ### 🧠 AI-решения и ассистенты
-
 Встраиваю нейросети в продукты и процессы — без магии, с понятным результатом.
-
 - чат-боты и ассистенты на базе LLM;
 - ответы по вашей базе знаний (RAG);
 - генерация и обработка контента, документов, заявок;
@@ -65,9 +73,7 @@
 *Ориентир: от 30 000 ₽ · от 5 дней*
 
 ### 🛠 Backend и API
-
 Надёжная серверная часть для сайтов, приложений и ботов.
-
 - REST и WebSocket API, документация;
 - Python / FastAPI и Node.js;
 - PostgreSQL, Redis, очереди и фоновые задачи;
@@ -76,9 +82,7 @@
 *Ориентир: от 40 000 ₽ · от 1 недели*
 
 ### 🎬 Видео, Reels и креативы
-
 Динамичные ролики и промо-видео для соцсетей и рекламы.
-
 - вертикальные Reels / Shorts и рекламные ролики;
 - сценарий, motion-графика, титры и субтитры;
 - единый визуальный стиль и адаптация под площадки;
@@ -87,9 +91,7 @@
 *Ориентир: от 15 000 ₽ · от 2 дней*
 
 ### 🧩 Инструменты и нестандартные задачи
-
 CLI-утилиты, десктоп-приложения, скрипты и прототипы для задач, под которые нет готового решения.
-
 - автоматизация рутины и внутренних процессов;
 - парсеры, конвертеры, обработчики данных;
 - технические исследования и прототипы.
@@ -127,6 +129,15 @@ CLI-утилиты, десктоп-приложения, скрипты и пр�
   <img src="https://img.shields.io/badge/Remotion-0B0C0E?style=for-the-badge&logo=remotion&logoColor=white" alt="Remotion">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
 </p>
+
+---
+
+## Статистика GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karkas-dev&show_icons=true&theme=dark&bg_color=0B0D12&title_color=FF7A2F&icon_color=FF7A2F&border_color=1E2430&hide_border=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karkas-dev&layout=compact&theme=dark&bg_color=0B0D12&title_color=FF7A2F&border_color=1E2430&hide_border=false" alt="Top Languages" />
+</div>
 
 ---
 
